@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "macOS 更新屏蔽器";
+"NSAppleEventsUsageDescription" = "macOS 更新屏蔽器仅在应用系统更新偏好或托管 /etc/hosts 规则时按需请求管理员授权。";

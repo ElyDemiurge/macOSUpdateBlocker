@@ -1,0 +1,148 @@
+/* App & Navigation */
+"sidebar.status.blocked" = "已屏蔽";
+"sidebar.status.partial" = "部分屏蔽";
+"sidebar.status.default" = "默认状态";
+"nav.overview" = "总览";
+"nav.policy" = "更新策略";
+"nav.network" = "网络拦截";
+"nav.badge_cache" = "红点与缓存";
+"nav.profiles" = "描述文件";
+
+/* Hero Status */
+"status.blocked.title" = "系统更新已屏蔽";
+"status.partial.title" = "部分策略已启用";
+"status.default.title" = "系统默认状态";
+"status.summary.format" = "macOS %@ · %@ · %lld 条 Hosts 规则";
+"status.summary.prefs_silenced" = "自动下载与安装已关闭";
+"status.summary.prefs_partial" = "已修改部分更新偏好";
+"status.summary.prefs_default" = "自动更新已开启";
+"status.security.kept" = "保留 XProtect 与安全更新";
+"status.security.disabled" = "安全更新已关闭";
+"status.last_sync.format" = "刷新于 %@";
+
+/* Common Actions */
+"action.recommended_block" = "一键屏蔽";
+"action.restore_defaults" = "恢复默认";
+"action.refresh" = "刷新";
+"action.apply_changes" = "应用";
+"action.discard_changes" = "放弃";
+"action.discard_and_refresh" = "放弃并刷新";
+"action.cancel" = "取消";
+"action.confirm" = "确认";
+"action.close" = "关闭";
+"action.rescan" = "扫描";
+"action.reveal_finder" = "在访达中显示";
+"action.move_trash" = "移到废纸篓";
+
+/* Floating Unsaved Bar */
+"unsaved.changes.format" = "有 %lld 项待应用修改";
+"unsaved.auth_hint" = "点击「应用」将请求一次管理员授权";
+
+/* Overview & Policy Switches */
+"section.core_policy" = "更新策略";
+"section.core_policy.footer" = "修改先暂存在本地，点击底部「应用」统一写入。";
+"section.system_updates" = "macOS 系统更新";
+"section.security_updates" = "安全与系统数据";
+"section.appstore_updates" = "App Store";
+"section.raw_plist" = "原始 Plist 键值";
+
+"policy.block_auto_check.title" = "关闭自动检查更新";
+"policy.block_auto_check.desc" = "不再定期检查新版本（AutomaticCheckEnabled）";
+"policy.block_auto_download.title" = "关闭自动下载更新";
+"policy.block_auto_download.desc" = "不再在后台下载 macOS 更新包（AutomaticDownload）";
+"policy.block_auto_install.title" = "关闭自动安装更新";
+"policy.block_auto_install.desc" = "不再自动安装 macOS 更新（AutomaticallyInstallMacOSUpdates）";
+"policy.keep_security_combined.title" = "保留 XProtect 与安全更新";
+"policy.keep_security_combined.desc" = "允许 XProtect 与安全响应更新，不升级系统版本";
+"policy.keep_config_data.title" = "保留系统数据与 XProtect";
+"policy.keep_config_data.desc" = "允许系统数据文件与 XProtect 更新（ConfigDataInstall）";
+"policy.keep_critical.title" = "保留安全响应更新";
+"policy.keep_critical.desc" = "允许紧急安全响应更新（CriticalUpdateInstall）";
+"policy.block_appstore.title" = "关闭 App Store 自动更新";
+"policy.block_appstore.desc" = "仅影响 App Store 应用（com.apple.commerce）";
+"badge.recommended" = "推荐";
+"badge.high_impact" = "高影响";
+
+/* Confirmations */
+"confirm.disable_security.title" = "关闭安全更新？";
+"confirm.disable_security.message" = "关闭 XProtect 或安全响应更新会降低系统安全性；保持开启不会触发 macOS 版本升级。";
+"confirm.restore.title" = "恢复系统默认？";
+"confirm.restore.message" = "将恢复 macOS 默认更新偏好，移除本应用写入 /etc/hosts 的规则，刷新 DNS 并重启 Dock。";
+"confirm.recommended.title" = "应用一键屏蔽？";
+"confirm.recommended.message" = "关闭自动检查、下载与安装，保留安全更新，启用推荐 Hosts 规则并清理已缓存更新提示与红点。";
+"confirm.enable_high_impact.title" = "启用 MobileAsset 拦截？";
+"confirm.enable_high_impact.message" = "屏蔽 mesu.apple.com 和 xp.apple.com 可能同时影响 XProtect、系统字体、词典与语音资源更新。";
+"confirm.refresh_discard.title" = "放弃未应用的修改？";
+"confirm.refresh_discard.message" = "刷新将重新读取系统状态，未应用的更改会被丢弃。";
+"confirm.trash_installer.title" = "将安装器移到废纸篓？";
+"confirm.trash_installer.message" = "即将把 %@（%@）移到废纸篓。";
+
+/* Network Blocking (Hosts) */
+"network.banner.title" = "/etc/hosts 网络拦截";
+"network.banner.body" = "规则写入 /etc/hosts 独立标记块（0.0.0.0 / ::0），不修改原有条目；首次写入前自动备份。";
+"network.section.groups" = "域名分组";
+"network.section.custom" = "自定义域名";
+"network.section.options" = "Hosts 选项";
+"network.group.catalog.title" = "更新目录与分发（Catalog / CDN）";
+"network.group.catalog.desc" = "屏蔽更新目录索引与下载节点。";
+"network.group.pallas.title" = "版本探测（Pallas / GDMF）";
+"network.group.pallas.desc" = "屏蔽新版本探测；可能影响 iOS 设备支持包下载。";
+"network.group.mobileasset.title" = "MobileAsset 资源";
+"network.group.mobileasset.desc" = "默认关闭；屏蔽后可能同时影响 XProtect、系统字体、词典与语音资源。";
+"network.custom.placeholder" = "例如 mesu.apple.com";
+"network.custom.add" = "添加";
+"network.custom.empty" = "暂无自定义域名";
+"network.custom.invalid" = "域名格式无效";
+"network.custom.duplicate" = "该域名已存在";
+"network.custom.covered_by_group" = "已包含在启用的分组中";
+"network.open_backups_button" = "打开备份目录";
+"network.flush_dns.title" = "自动刷新 DNS 缓存";
+"network.flush_dns.desc" = "写入后刷新 dscacheutil 与 mDNSResponder。";
+"network.preview_button" = "预览 Hosts 区块";
+"network.clear_all_button" = "清空全部规则";
+"network.preview.title" = "/etc/hosts 托管区块";
+"network.preview.empty" = "当前无启用规则，应用后将移除托管区块。";
+
+/* Badge & Cache */
+"badge.card.title" = "Dock 红点";
+"badge.status.clean" = "无红点";
+"badge.status.active.format" = "红点计数：%lld";
+"badge.clear_button" = "清理红点";
+"badge.note" = "清理时将重启 Dock；如受系统权限限制，将请求一次管理员授权。";
+"cache.section.offers" = "已缓存的更新记录（RecommendedUpdates）";
+"cache.clear_offers_button" = "清除缓存与红点";
+"cache.offers.empty" = "无已缓存的更新记录";
+"cache.offers.note" = "清除已缓存的更新记录并重启 softwareupdated。未屏蔽 MobileAsset 时，手动检查更新仍可能发现新版本。";
+"cache.section.sip" = "系统级更新缓存（只读）";
+"cache.sip.empty" = "未检测到系统级更新缓存文件";
+"cache.sip.note" = "以上目录受 SIP（restricted）保护，第三方应用无法直接删除；屏蔽生效后不影响使用。";
+"cache.card.title" = "系统安装器";
+"cache.status.empty" = "未发现安装器";
+"cache.status.found.format" = "%lld 个安装器（%@）";
+"cache.empty.detail" = "/Applications 中未发现 macOS 安装器。";
+"cache.section.installers" = "已下载的系统安装器";
+
+/* Profiles & Deferral */
+"profile.mdm.enrolled" = "设备状态：MDM 受管";
+"profile.mdm.unmanaged" = "设备状态：非 MDM 受管";
+"profile.mdm.unknown" = "设备状态：未知";
+"profile.mdm.unmanaged_hint" = "本地偏好与 Hosts 规则直接生效；.mobileconfig 延迟策略仅在 MDM 受管设备上强制生效。";
+"profile.mdm.enrolled_hint" = "当前设备已加入 MDM，导出的 .mobileconfig 遵循 com.apple.applicationaccess 规范。";
+"profile.section.deferral" = "延迟更新描述文件（.mobileconfig）";
+"profile.major_days" = "大版本延迟";
+"profile.minor_days" = "小版本延迟";
+"profile.days.format" = "%lld 天";
+"profile.include_su_payload" = "附带 com.apple.SoftwareUpdate 自动更新限制";
+"profile.export_button" = "导出 .mobileconfig";
+"profile.open_settings_button" = "打开「设备管理」";
+
+/* Toasts & Errors */
+"toast.applied" = "已应用";
+"toast.restored" = "已恢复系统默认";
+"toast.cancelled" = "已取消";
+"toast.badge_cleared" = "已清理红点";
+"toast.cached_updates_cleared" = "已清除缓存与红点";
+"toast.profile_exported" = "已导出描述文件";
+"toast.trash_moved" = "已移到废纸篓";
+"toast.refreshed" = "已刷新";
+"error.prefix" = "失败：";

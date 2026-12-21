@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "macOS UpdateBlocker";
+"NSAppleEventsUsageDescription" = "macOS UpdateBlocker requests administrator authorization on demand to apply system update preferences and managed /etc/hosts rules.";

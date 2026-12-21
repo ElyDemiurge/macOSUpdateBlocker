@@ -1,0 +1,148 @@
+/* App & Navigation */
+"sidebar.status.blocked" = "Blocked";
+"sidebar.status.partial" = "Partially Blocked";
+"sidebar.status.default" = "System Defaults";
+"nav.overview" = "Overview";
+"nav.policy" = "Update Policy";
+"nav.network" = "Network Blocking";
+"nav.badge_cache" = "Badge & Cache";
+"nav.profiles" = "Profiles";
+
+/* Hero Status */
+"status.blocked.title" = "macOS Updates Blocked";
+"status.partial.title" = "Partially Blocked";
+"status.default.title" = "System Defaults";
+"status.summary.format" = "macOS %@ · %@ · %lld Hosts rules";
+"status.summary.prefs_silenced" = "Auto download & install off";
+"status.summary.prefs_partial" = "Custom update preferences";
+"status.summary.prefs_default" = "Automatic updates on";
+"status.security.kept" = "XProtect & security updates on";
+"status.security.disabled" = "Security updates off";
+"status.last_sync.format" = "Updated %@";
+
+/* Common Actions */
+"action.recommended_block" = "Block Now";
+"action.restore_defaults" = "Restore Defaults";
+"action.refresh" = "Refresh";
+"action.apply_changes" = "Apply";
+"action.discard_changes" = "Discard";
+"action.discard_and_refresh" = "Discard & Refresh";
+"action.cancel" = "Cancel";
+"action.confirm" = "Confirm";
+"action.close" = "Close";
+"action.rescan" = "Scan";
+"action.reveal_finder" = "Reveal in Finder";
+"action.move_trash" = "Move to Trash";
+
+/* Floating Unsaved Bar */
+"unsaved.changes.format" = "%lld pending changes";
+"unsaved.auth_hint" = "Click Apply to authorize once";
+
+/* Overview & Policy Switches */
+"section.core_policy" = "Update Policy";
+"section.core_policy.footer" = "Changes are staged locally until you click Apply.";
+"section.system_updates" = "macOS System Updates";
+"section.security_updates" = "Security & System Data";
+"section.appstore_updates" = "App Store";
+"section.raw_plist" = "Raw Plist Keys";
+
+"policy.block_auto_check.title" = "Disable Automatic Checks";
+"policy.block_auto_check.desc" = "Stop periodic update checks (AutomaticCheckEnabled)";
+"policy.block_auto_download.title" = "Disable Automatic Downloads";
+"policy.block_auto_download.desc" = "Stop background macOS update downloads (AutomaticDownload)";
+"policy.block_auto_install.title" = "Disable Automatic Install";
+"policy.block_auto_install.desc" = "Stop automatic macOS installation (AutomaticallyInstallMacOSUpdates)";
+"policy.keep_security_combined.title" = "Keep XProtect & Security Updates";
+"policy.keep_security_combined.desc" = "Allow XProtect and security responses without OS upgrades";
+"policy.keep_config_data.title" = "Keep System Data & XProtect";
+"policy.keep_config_data.desc" = "Allow system data and XProtect updates (ConfigDataInstall)";
+"policy.keep_critical.title" = "Keep Security Responses";
+"policy.keep_critical.desc" = "Allow rapid security responses (CriticalUpdateInstall)";
+"policy.block_appstore.title" = "Disable App Store Auto Updates";
+"policy.block_appstore.desc" = "Affects App Store apps only (com.apple.commerce)";
+"badge.recommended" = "Recommended";
+"badge.high_impact" = "High Impact";
+
+/* Confirmations */
+"confirm.disable_security.title" = "Disable Security Updates?";
+"confirm.disable_security.message" = "Disabling XProtect or security responses reduces protection. Keeping them enabled will not upgrade macOS.";
+"confirm.restore.title" = "Restore System Defaults?";
+"confirm.restore.message" = "Restore default macOS update preferences, remove managed /etc/hosts rules, flush DNS, and restart Dock.";
+"confirm.recommended.title" = "Apply Recommended Block?";
+"confirm.recommended.message" = "Disable automatic checks, downloads, and installs, keep security updates on, enable recommended Hosts rules, and clear cached update offers & badges.";
+"confirm.enable_high_impact.title" = "Block MobileAsset Domains?";
+"confirm.enable_high_impact.message" = "Blocking mesu.apple.com and xp.apple.com may also affect XProtect, system fonts, dictionaries, and speech assets.";
+"confirm.refresh_discard.title" = "Discard Pending Changes?";
+"confirm.refresh_discard.message" = "Refreshing reloads live system state and discards unapplied changes.";
+"confirm.trash_installer.title" = "Move Installer to Trash?";
+"confirm.trash_installer.message" = "Move %@ (%@) to the Trash.";
+
+/* Network Blocking (Hosts) */
+"network.banner.title" = "/etc/hosts Blocking";
+"network.banner.body" = "Rules are stored inside an isolated marker block in /etc/hosts (0.0.0.0 / ::0) without altering existing entries. A backup is saved before first edit.";
+"network.section.groups" = "Domain Groups";
+"network.section.custom" = "Custom Domains";
+"network.section.options" = "Hosts Options";
+"network.group.catalog.title" = "Update Catalog & CDN";
+"network.group.catalog.desc" = "Blocks update catalog indexes and download nodes.";
+"network.group.pallas.title" = "Version Discovery (Pallas / GDMF)";
+"network.group.pallas.desc" = "Blocks new OS version checks; may affect iOS device support packages.";
+"network.group.mobileasset.title" = "MobileAsset";
+"network.group.mobileasset.desc" = "Off by default; blocking may also affect XProtect, fonts, dictionaries, and speech assets.";
+"network.custom.placeholder" = "e.g. mesu.apple.com";
+"network.custom.add" = "Add";
+"network.custom.empty" = "No custom domains";
+"network.custom.invalid" = "Invalid domain format";
+"network.custom.duplicate" = "Domain already in list";
+"network.custom.covered_by_group" = "Already covered by an enabled group";
+"network.open_backups_button" = "Open Backups";
+"network.flush_dns.title" = "Flush DNS Cache Automatically";
+"network.flush_dns.desc" = "Runs dscacheutil and reloads mDNSResponder after saving.";
+"network.preview_button" = "Preview Hosts Block";
+"network.clear_all_button" = "Clear All Rules";
+"network.preview.title" = "Managed /etc/hosts Block";
+"network.preview.empty" = "No active rules. Applying will remove the managed block.";
+
+/* Badge & Cache */
+"badge.card.title" = "Dock Badge";
+"badge.status.clean" = "No badge";
+"badge.status.active.format" = "Badge count: %lld";
+"badge.clear_button" = "Clear Badge";
+"badge.note" = "Restarts Dock briefly. If restricted by macOS permissions, one admin prompt will appear.";
+"cache.section.offers" = "Cached Update Offers (RecommendedUpdates)";
+"cache.clear_offers_button" = "Clear Cache & Badge";
+"cache.offers.empty" = "No cached update offers";
+"cache.offers.note" = "Clears cached update records and restarts softwareupdated. If MobileAsset is not blocked, manual checks may still detect updates.";
+"cache.section.sip" = "System Update Caches (Read-Only)";
+"cache.sip.empty" = "No system update cache files detected";
+"cache.sip.note" = "Protected by SIP (restricted) and cannot be deleted externally; once blocking is active, stale entries will not trigger downloads or installs.";
+"cache.card.title" = "Installers";
+"cache.status.empty" = "No installers found";
+"cache.status.found.format" = "%lld installer(s) (%@)";
+"cache.empty.detail" = "No macOS installers found in /Applications.";
+"cache.section.installers" = "Downloaded macOS Installers";
+
+/* Profiles & Deferral */
+"profile.mdm.enrolled" = "Device: MDM Managed";
+"profile.mdm.unmanaged" = "Device: Unmanaged Mac";
+"profile.mdm.unknown" = "Device: Unknown";
+"profile.mdm.unmanaged_hint" = "Local preferences and Hosts rules apply directly; .mobileconfig deferral keys are enforced only on MDM-managed Macs.";
+"profile.mdm.enrolled_hint" = "This Mac is MDM-managed. Exported .mobileconfig profiles follow Apple's com.apple.applicationaccess schema.";
+"profile.section.deferral" = "Deferral Profile (.mobileconfig)";
+"profile.major_days" = "Major OS Deferral";
+"profile.minor_days" = "Minor OS Deferral";
+"profile.days.format" = "%lld days";
+"profile.include_su_payload" = "Include com.apple.SoftwareUpdate restrictions";
+"profile.export_button" = "Export .mobileconfig";
+"profile.open_settings_button" = "Open Device Management";
+
+/* Toasts & Errors */
+"toast.applied" = "Applied";
+"toast.restored" = "Restored to defaults";
+"toast.cancelled" = "Cancelled";
+"toast.badge_cleared" = "Badge cleared";
+"toast.cached_updates_cleared" = "Cache & badge cleared";
+"toast.profile_exported" = "Profile exported";
+"toast.trash_moved" = "Moved to Trash";
+"toast.refreshed" = "Refreshed";
+"error.prefix" = "Failed: ";
